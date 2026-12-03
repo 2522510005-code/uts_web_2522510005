@@ -1,0 +1,8 @@
+application/logs/*.php
+application/cache/*
+!application/cache/index.html
+!application/cache/.htaccess
+uploads/penyewa/*
+!uploads/penyewa/index.html
+.DS_Store
+Thumbs.db
